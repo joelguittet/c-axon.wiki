@@ -6,6 +6,8 @@ The purpose of this page is to present briefly the global architecture of the c-
 
 The following schema illustrates how the library is implemented.
 
+![Architecture](https://github.com/joelguittet/c-axon/wiki/architecture/architecture.png)
+
 The `[ xxx ]` annotations mean the link is performed for the selected axon configuration only: PUB for publisher, SUB for subscriber, PUSH for pusher, PULL for puller, REQ for requester and REP for replier.
 
 ### axon
