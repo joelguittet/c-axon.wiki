@@ -12,7 +12,7 @@ The `[ xxx ]` annotations mean the link is performed for the selected axon confi
 
 ### axon
 
-The `axon` part contains the exposed functions of the API to bin/connect/send/receive data. The purpose of this layer is to format messages to and from the other axon instances.
+The `axon` part contains the exposed functions of the API to bind/connect/send/receive data. The purpose of this layer is to format messages to and from the other axon instances.
 
 ### sock
 
