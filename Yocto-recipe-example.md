@@ -12,7 +12,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=f08e46338b66766438fb52779c96853b"
 
 inherit cmake pkgconfig
 
-PR = "r0"
+PR = "r1"
 
 S = "${WORKDIR}/git"
 
